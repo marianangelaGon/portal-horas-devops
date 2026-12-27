@@ -70,7 +70,7 @@ jobs:
 
       - name: Ejecutar pruebas automatizadas de la API (pytest)
         working-directory: ./api
-        run: pytest -v
+        run: python -m pytest -v
 
   deploy:
     name: Deploy - Despliegue simulado en desarrollo
