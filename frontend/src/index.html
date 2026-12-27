@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Horas Médicas | Red de Centros Ambulatorios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Portal de Disponibilidad de Horas Médicas</h1>
+    <p>Red de Centros de Atención Ambulatoria — Datos ficticios para simulación DevOps</p>
+    <div id="service-status" class="status-badge status-loading">Verificando estado de la API...</div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="card-header">
+        <h2>Especialidades y Horarios Ficticios Disponibles</h2>
+        <button id="refresh-btn" type="button">Actualizar</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Especialidad</th>
+            <th>Centro Médico</th>
+            <th>Bloque Disponible</th>
+            <th>Estado</th>
+          </tr>
+        </thead>
+        <tbody id="appointments-body">
+          <tr>
+            <td colspan="5">Cargando horarios desde la API...</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card info-card">
+      <h2>Nota de Seguridad y Privacidad</h2>
+      <p>
+        Este entorno utiliza exclusivamente información ficticia con fines académicos.
+        No almacena ni solicita nombres, RUT ni datos clínicos de pacientes.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>portal-horas-devops © 2026 | Endpoints: <a href="/api/health">/api/health</a> · <a href="/api/appointments">/api/appointments</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
