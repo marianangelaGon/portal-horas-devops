@@ -41,7 +41,7 @@ jobs:
             echo "ERROR: Se detectó un archivo .env versionado en el repositorio."
             exit 1
           fi
-          if grep -rnE "(AWS_SECRET_ACCESS_KEY|PRIVATE KEY|api_key\s*=\s*['\"][A-Za-z0-9]{16,})" --exclude-dir=.git .; then
+          if grep -rnE "(AWS_SECRET_ACCESS_KEY|PRIVATE KEY|api_key\s*=\s*['\"][A-Za-z0-9]{16,})" --exclude-dir=.git --exclude-dir=.github .; then
             echo "ERROR: Se detectó un posible secreto en el repositorio."
             exit 1
           fi
